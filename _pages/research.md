@@ -73,7 +73,7 @@ nav_order: 1
 
 <!-- ### Prevalence Results for Economics and Game Theory (with [Moeen Nehzati](https://moeennehzati.github.io/)). -->
 
-<!-- ### Moral Hazard, Strategic Bankruptcy, and Environmental Policy Design. With Lucas Schmitz and Krista Duncan.
+<!-- ### Moral Hazard, Strategic Bankruptcy, and Environmental Policy Design. With Lucas Schmitz and Krista Duncan. -->
 
 ### Determinants of Fiscal Capacity in Early Modern Europe.
 
